@@ -1,10 +1,14 @@
 {
   "name": "automated-testing-app",
   "version": "0.0.1",
-  "description": "Boilerplate for the Quality Assurance and Testing with Chai challenges",
+  "description": "Portfolio-ready Node.js automation testing project with API, UI, and regression coverage",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "mocha --ui tdd tests/*.js",
+    "test:unit": "mocha --ui tdd tests/1_unit-tests.js",
+    "test:functional": "mocha --ui tdd tests/2_functional-tests.js tests/3_regression-tests.js",
+    "test:watch": "mocha --ui tdd --watch tests/*.js"
   },
   "dependencies": {
     "body-parser": "1.19.0",
